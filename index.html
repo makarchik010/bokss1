@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>БОКС №1 — Детейлинг-центр в Ижевске | Химчистка, полировка, ремонт сколов</title>
+  <meta name="description" content="Детейлинг-центр БОКС №1 в Ижевске (ул. Потёмкина, 110а). Детейлинг-химчистка салона, полировка кузова, защитные составы и ремонт сколов на лобовом стекле. Бесплатная консультация." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#111315',
+            steel: '#1A1D21',
+            borderDark: '#2A2F36',
+            gold: '#F59E0B',
+            goldHover: '#D97706',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-obsidian text-zinc-100 antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Шапка -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur border-b border-borderDark">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gold text-obsidian flex items-center justify-center font-extrabold text-sm tracking-tighter">№1</div>
+        <div>
+          <div class="font-extrabold text-base sm:text-lg leading-none tracking-tight text-white">БОКС №1</div>
+          <div class="text-[11px] text-zinc-400 mt-0.5">Детейлинг-центр • Ижевск, Потёмкина, 110а</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+73412775701" class="hidden sm:flex flex-col text-right">
+          <span class="text-sm font-bold text-white hover:text-gold transition">+7 (3412) 77-57-01</span>
+          <span class="text-[11px] text-zinc-400">Пн–Пт 9:00–19:00, Сб 9:00–17:00</span>
+        </a>
+        <button onclick="openModal('Бесплатная консультация и осмотр')" class="bg-gold hover:bg-goldHover text-obsidian text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl transition">
+          Записаться
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Первый экран -->
+  <section class="pt-8 pb-12 sm:pt-14 sm:pb-16 px-4 border-b border-borderDark">
+    <div class="max-w-5xl mx-auto grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 bg-steel border border-borderDark px-3 py-1.5 rounded-full text-xs font-medium text-zinc-300">
+          <span class="w-2 h-2 rounded-full bg-gold"></span>
+          <span>Ижевск, ул. Потёмкина, 110а • Бесплатный осмотр авто</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-[42px] leading-[1.12] font-extrabold tracking-tight text-white">
+          Профессиональный детейлинг, химчистка и полировка авто в Ижевске
+        </h1>
+
+        <p class="text-base sm:text-lg text-zinc-400 leading-relaxed max-w-xl">
+          Возвращаем салону свежесть нового автомобиля, убираем царапины и паутинку с кузова, останавливаем трещины и сколы на лобовом стекле. Точный расчёт стоимости до начала работ.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <button onclick="openModal('Расчёт стоимости детейлинга')" class="bg-gold hover:bg-goldHover text-obsidian font-bold px-6 py-3.5 rounded-xl transition text-center shadow-lg shadow-amber-500/10">
+            Рассчитать стоимость под авто
+          </button>
+          <a href="#services" class="bg-steel hover:bg-zinc-800 text-white border border-borderDark font-semibold px-6 py-3.5 rounded-xl transition text-center">
+            Услуги центра
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-4 border-t border-borderDark text-xs sm:text-sm">
+          <div>
+            <div class="font-bold text-white">0 ₽ осмотр</div>
+            <div class="text-zinc-400">Оценим состояние ЛКП и салона на месте</div>
+          </div>
+          <div>
+            <div class="font-bold text-white">Локально и целиком</div>
+            <div class="text-zinc-400">От чистки руля и сидений до полного комплекса</div>
+          </div>
+          <div>
+            <div class="font-bold text-white">Бережная химия</div>
+            <div class="text-zinc-400">Безопасно для кожи, алькантары и электроники</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карточка быстрого расчёта -->
+      <div class="lg:col-span-5 bg-steel p-6 sm:p-7 rounded-2xl border border-borderDark shadow-xl">
+        <div class="text-xs font-bold uppercase tracking-wider text-gold mb-1">Оценка за 10 минут</div>
+        <h2 class="text-xl font-bold text-white mb-1.5">Узнайте точную цену для вашего авто</h2>
+        <p class="text-xs sm:text-sm text-zinc-400 mb-5">Укажите класс машины и задачу — мастер назовёт стоимость и подберёт свободный бокс.</p>
+
+        <form onsubmit="handleFormSubmit(event)" class="space-y-3.5">
+          <div>
+            <label class="block text-xs font-medium text-zinc-300 mb-1">Тип кузова</label>
+            <select name="carClass" class="w-full bg-obsidian border border-borderDark rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-gold">
+              <option value="Седан / Хэтчбек">Седан / Хэтчбек</option>
+              <option value="Кроссовер / Универсал">Кроссовер / Универсал</option>
+              <option value="Внедорожник / Минивэн">Внедорожник / Минивэн</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-zinc-300 mb-1">Интересующая услуга</label>
+            <select name="service" class="w-full bg-obsidian border border-borderDark rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-gold">
+              <option value="Полная или локальная химчистка салона">Полная или локальная химчистка салона</option>
+              <option value="Полировка кузова / удаление царапин">Полировка кузова / удаление царапин</option>
+              <option value="Ремонт скола / трещины на лобовом стекле">Ремонт скола / трещины на лобовом стекле</option>
+              <option value="Защитные покрытия (керамика / твёрдый воск)">Защитные покрытия (керамика / воск)</option>
+              <option value="Предпродажная подготовка автомобиля">Предпродажная подготовка авто</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-zinc-300 mb-1">Телефон или Telegram / ВК</label>
+            <input type="text" name="contact" required placeholder="+7 (___) ___-__-__" class="w-full bg-obsidian border border-borderDark rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-gold" />
+          </div>
+          <button type="submit" class="w-full bg-gold hover:bg-goldHover text-obsidian font-bold py-3 rounded-xl transition">
+            Получить расчёт и консультацию
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги центра -->
+  <section id="services" class="py-12 sm:py-16 px-4">
+    <div class="max-w-5xl mx-auto">
+      <div class="mb-8">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Услуги детейлинг-центра «БОКС №1»</h2>
+        <p class="text-sm text-zinc-400 mt-1">Работаем как комплексно, так и точечно — по отдельным элементам салона и кузова</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-steel p-5 rounded-2xl border border-borderDark flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-gold uppercase mb-1">Салон</div>
+            <h3 class="font-bold text-lg text-white mb-2">Детейлинг-химчистка салона</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Глубокая чистка сидений, потолка, ковролина, дверных карт, руля и подлокотника с безопасной сушкой и удалением запахов.</p>
+          </div>
+          <button onclick="openModal('Химчистка салона')" class="mt-4 text-left text-sm font-semibold text-gold hover:underline">
+            Рассчитать цену →
+          </button>
+        </div>
+
+        <div class="bg-steel p-5 rounded-2xl border border-borderDark flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-gold uppercase mb-1">Кузов</div>
+            <h3 class="font-bold text-lg text-white mb-2">Полировка кузова и фар</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Восстановительная, мягкая и локальная полировка отдельных элементов (бампера, двери, крылья). Возвращаем глубокий блеск ЛКП.</p>
+          </div>
+          <button onclick="openModal('Полировка кузова')" class="mt-4 text-left text-sm font-semibold text-gold hover:underline">
+            Записаться на осмотр →
+          </button>
+        </div>
+
+        <div class="bg-steel p-5 rounded-2xl border border-borderDark flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-gold uppercase mb-1">Автостёкла</div>
+            <h3 class="font-bold text-lg text-white mb-2">Ремонт сколов и трещин</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Остановка и заливка сколов на лобовом стекле профессиональными полимерами — сохраняем родное стекло без дорогой замены.</p>
+          </div>
+          <button onclick="openModal('Ремонт скола на лобовом стекле')" class="mt-4 text-left text-sm font-semibold text-gold hover:underline">
+            Уточнить стоимость →
+          </button>
+        </div>
+
+        <div class="bg-steel p-5 rounded-2xl border border-borderDark flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-gold uppercase mb-1">Защита ЛКП</div>
+            <h3 class="font-bold text-lg text-white mb-2">Керамика и защитные составы</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Нанесение керамических покрытий, жидкого стекла и твёрдого воска для защиты кузова от реагентов, пескоструя и выгорания.</p>
+          </div>
+          <button onclick="openModal('Защитные покрытия кузова')" class="mt-4 text-left text-sm font-semibold text-gold hover:underline">
+            Подобрать состав →
+          </button>
+        </div>
+
+        <div class="bg-steel p-5 rounded-2xl border border-borderDark flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-gold uppercase mb-1">Точечный уход</div>
+            <h3 class="font-bold text-lg text-white mb-2">Локальная химчистка элементов</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">Не обязательно платить за весь салон: почистим только водительское сиденье, руль, подлокотник или уберём свежее пятно.</p>
+          </div>
+          <button onclick="openModal('Локальная химчистка')" class="mt-4 text-left text-sm font-semibold text-gold hover:underline">
+            Записаться →
+          </button>
+        </div>
+
+        <div class="bg-gradient-to-br from-amber-500/15 to-steel p-5 rounded-2xl border border-gold/40 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold text-gold uppercase mb-1">Бесплатно</div>
+            <h3 class="font-bold text-lg text-white mb-2">Осмотр и консультация мастера</h3>
+            <p class="text-sm text-zinc-300 leading-relaxed">Заезжайте на Потёмкина, 110а — осмотрим автомобиль при правильном освещении и составим честную смету без навязанных допов.</p>
+          </div>
+          <button onclick="openModal('Бесплатный осмотр на Потёмкина, 110а')" class="mt-4 bg-gold hover:bg-goldHover text-obsidian text-sm font-bold py-2.5 px-4 rounded-xl transition">
+            Записаться на осмотр
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты и подвал -->
+  <footer class="bg-black text-zinc-400 py-10 px-4 border-t border-borderDark">
+    <div class="max-w-5xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
+      <div>
+        <div class="font-extrabold text-lg text-white mb-2">Детейлинг-центр «БОКС №1»</div>
+        <p class="text-zinc-500 text-xs leading-relaxed">Профессиональный уход за салоном и кузовом автомобиля в Ижевске.</p>
+      </div>
+      <div class="space-y-1.5">
+        <div class="text-white font-medium">Адрес и график работы</div>
+        <p class="text-zinc-400">г. Ижевск, ул. Потёмкина, 110а</p>
+        <p class="text-zinc-400">Пн–Пт: 9:00–19:00, Сб: 9:00–17:00</p>
+      </div>
+      <div class="space-y-2">
+        <div class="text-white font-medium">Запись и консультация</div>
+        <a href="tel:+73412775701" class="block text-base font-bold text-white hover:text-gold transition">+7 (3412) 77-57-01</a>
+        <div class="flex gap-4 text-xs pt-1">
+          <a href="https://vk.com/bokss1" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition">Группа ВКонтакте →</a>
+          <a href="https://yandex.ru/maps/?text=Ижевск, улица Потёмкина, 110а" target="_blank" rel="noopener noreferrer" class="text-zinc-400 hover:text-white transition">На карте →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Фирменная подпись студии -->
+    <div class="max-w-5xl mx-auto mt-8 pt-6 border-t border-zinc-900 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-600">
+      <div>© 2026 Детейлинг-центр «БОКС №1», Ижевск. Демо-прототип.</div>
+      <a href="https://skovtech.ru" target="_blank" rel="noopener noreferrer" class="tracking-widest uppercase font-medium text-zinc-400 hover:text-white transition">
+        ENGINEERED BY <span class="text-gold">SKOV TECHNOLOGIES</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Модальное окно -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4 backdrop-blur-xs">
+    <div class="bg-steel text-white rounded-2xl max-w-md w-full p-6 relative border border-borderDark shadow-2xl">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-2xl leading-none">&times;</button>
+      <div class="text-xs font-bold text-gold uppercase tracking-wider mb-1">Запись в «БОКС №1»</div>
+      <h3 id="modalTitle" class="text-xl font-bold mb-2">Бесплатная консультация</h3>
+      <p class="text-xs text-zinc-400 mb-4">Оставьте контакт — мастер свяжется с вами, сориентирует по цене и времени.</p>
+
+      <form onsubmit="handleFormSubmit(event)" class="space-y-3">
+        <input type="text" name="car" placeholder="Марка и модель авто (необязательно)" class="w-full bg-obsidian border border-borderDark rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-gold" />
+        <input type="text" name="contact" required placeholder="Телефон или Telegram / ВК" class="w-full bg-obsidian border border-borderDark rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-gold" />
+        <button type="submit" class="w-full bg-gold hover:bg-goldHover text-obsidian font-bold py-3 rounded-xl transition">
+          Жду ответа мастера
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Уведомление -->
+  <div id="toast" class="fixed bottom-4 right-4 z-50 hidden bg-zinc-900 border border-gold/50 text-white text-sm px-4 py-3 rounded-xl shadow-lg">
+    Заявка принята! Мастер «БОКС №1» свяжется с вами в ближайшее время.
+  </div>
+
+  <script>
+    const modal = document.getElementById('bookingModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const toast = document.getElementById('toast');
+
+    function openModal(title) {
+      modalTitle.textContent = title;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      closeModal();
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 4000);
+    }
+  </script>
+</body>
+</html>
